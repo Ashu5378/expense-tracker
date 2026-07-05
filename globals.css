@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f7f6f2;
+  color: #12151a;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e8e6df;
+  box-shadow: 0 1px 3px rgba(18, 21, 26, 0.04);
+}
